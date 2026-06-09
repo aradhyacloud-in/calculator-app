@@ -1,0 +1,8 @@
+# Virtual Environments
+venv/
+
+# Secrets and Environment Variables
+.env
+
+# Python Cache files
+__pycache__/
